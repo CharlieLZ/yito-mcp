@@ -1,0 +1,43 @@
+{
+  "name": "yito-mcp",
+  "version": "1.0.0",
+  "description": "Official Remote MCP client & stdio bridge for Yito AI — 55 AI video, image, avatar & audio models over Streamable HTTP with OAuth 2.1, 1.2x API pricing, cheap-first multi-provider failover, and automatic $0 failure refunds.",
+  "mcpName": "ai.yito/yito-mcp",
+  "type": "module",
+  "bin": {
+    "yito-mcp": "./bin/yito-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "yito",
+    "kling-3",
+    "seedance-2",
+    "veo-3",
+    "wan-2-7",
+    "hailuo-3",
+    "nano-banana-2",
+    "flux",
+    "ai-video-mcp",
+    "ai-image-mcp"
+  ],
+  "homepage": "https://yito.ai/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CharlieLZ/yito-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CharlieLZ/yito-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

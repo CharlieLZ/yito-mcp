@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.yito/yito-mcp",
+  "title": "Yito AI — 55-Model Video, Image, Avatar & Audio API Hub MCP",
+  "description": "55 AI video, image & audio models over Remote MCP: 1.2x rate, cheap-first failover, $0 refunds.",
+  "version": "1.0.0",
+  "websiteUrl": "https://yito.ai/mcp",
+  "icons": [
+    {
+      "src": "https://yito.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/CharlieLZ/yito-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yito.ai/api/mcp"
+    }
+  ]
+}
